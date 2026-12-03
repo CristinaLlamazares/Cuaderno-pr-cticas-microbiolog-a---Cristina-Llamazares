@@ -241,7 +241,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 4 — Proceso de centrifugación
 
 - **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
-- **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.
+- **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.![Proceso de centrifugación](../assets/P03/tubo_y_centrifuga_durante_la_preparacion_concentrada_04.jpg)
 - **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
 - **Control de seguridad o calidad visible:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
