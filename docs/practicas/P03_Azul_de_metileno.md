@@ -232,7 +232,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
-- **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
+- **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.![Campo microscópico de la preparación teñida sin centrifugación](../assets/P03/campo_microscopico_teñido_sin_centrifugacion_03.jpg)
 - **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
 - **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
 - **Autoría:** [Propia / compartida con tu pareja]
