@@ -214,7 +214,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 1 — Preparación del colorante
 
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
-- **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.![Preparación autorizada de la solución de azul de metileno](../assets/P03/preparacion_autorizada_de_la_solucion_de_azul_de_metileno_01.jpg)
+- **Texto alternativo:** ![Preparación autorizada de la solución de azul de metileno](../assets/P03/preparacion_autorizada_de_la_solucion_de_azul_de_metileno_01.jpg)
 - **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
 - **Control de seguridad o calidad visible:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
@@ -223,7 +223,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 2 — Proceso de tinción
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
-- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.
+- **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.![Aplicación del azul de metileno a la muestra en el portaobjetos](../assets/P03/aplicacion_del_azul_de_metileno_a_la_muestra_en_el_portaobjetos_02.jpg)
 - **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
 - **Medida de seguridad o calidad que demuestra:** [Completa]
 - **Autoría:** [Propia / compartida con tu pareja]
