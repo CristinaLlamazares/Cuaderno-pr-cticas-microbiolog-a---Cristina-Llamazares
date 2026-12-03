@@ -251,7 +251,8 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
 - **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
-- **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
+- **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.![Campo microscópico teñido con centrifugación
+](../assets/P03/campo_microscopico_de_la_preparacion_teñida_tras_centrifugacion_05.jpg)
 - **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
 - **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
 - **Autoría:** [Propia / compartida con tu pareja]
