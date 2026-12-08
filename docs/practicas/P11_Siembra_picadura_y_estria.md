@@ -32,7 +32,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Grupo / pareja de trabajo | Pareja: Natalia Carrasco Jiménez |
 | Fecha de realización | 18/11/2026 |
 | Fecha de lectura o revisión | 24/11/2026 |
-| Rol desempeñado | [Operador/a, observador/a, registrador/a u otro] |
+| Rol desempeñado | Operadora: Realicé directamente las técnicas de siembra y la manipulación del instrumental durante la práctica, junto con mi pareja Natalia. |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
 | Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
 | Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
