@@ -222,7 +222,7 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 Interpreta la trazabilidad y el resultado del tubo de BHI a partir de los registros y controles disponibles. Distingue crecimiento observado, viabilidad confirmada y pureza; explica cómo una desviación, ausencia de crecimiento o dato no disponible cambia la decisión profesional.
 
-Tras sacar los tubos de la incubadora, se observó turbidez en el caldo BHI y acumulación de material blanquecino en el fondo, indicios de crecimiento bacteriano de Bacillus CECT 40. Durante el procedimiento se mantuvieron condiciones de asepsia para evitar contaminaciones y no se observaron signos evidentes de contaminación. Por tanto, el resultado fue compatible con una recuperación satisfactoria de la cepa.
+Los tubos se introdujeron en la incubadora duarante 1 hora a 37º C. Tras sacar los tubos de la incubadora, se observó turbidez en el caldo BHI y acumulación de material blanquecino en el fondo, indicios de crecimiento bacteriano de Bacillus CECT 40. Durante el procedimiento se mantuvieron condiciones de asepsia para evitar contaminaciones y no se observaron signos evidentes de contaminación. Por tanto, el resultado fue compatible con una recuperación satisfactoria de la cepa. 
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
