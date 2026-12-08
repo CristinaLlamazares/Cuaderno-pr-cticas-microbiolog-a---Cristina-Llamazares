@@ -181,13 +181,17 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
+La siembra en estría simple o continua se realizó a partir del cultivo líquido de Bacillus CECT 40 recuperado en la práctica P08, utilizando los materiales adecuados y manteniendo las condiciones de asepsia.
 
+Tras la incubación, se observó crecimiento bacteriano con colonias de color crema o blanquecino, principalmente circulares y de distintos tamaños. La distribución seguía el recorrido de la siembra, con zonas de mayor agrupación y otras con colonias aisladas.
+
+El resultado confirma que el cultivo contenía microorganismos viables y que la técnica permitió obtener algunas colonias separadas. No obstante, la observación macroscópica no permite asegurar la pureza ni identificar definitivamente el microorganismo, por lo que serían necesarias pruebas microscópicas y de identificación posteriores.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+En conclusión, Se realizó correctamente la siembra en estría simple de Bacillus CECT 40, obteniendo crecimiento bacteriano con colonias blanquecinas o crema de distintos tamaños y distribución. Se cumplió el objetivo de la práctica, aunque sería necesario realizar pruebas adicionales para confirmar la identidad y pureza del cultivo.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
