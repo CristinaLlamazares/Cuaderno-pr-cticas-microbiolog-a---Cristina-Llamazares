@@ -218,19 +218,20 @@ Puedes añadir hasta tres evidencias más si son pertinentes; no fabriques imág
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No se observaron problemas importantes | Se siguió el procedimiento indicado por el profesor | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta si el lote de BHI cumple la dosis de su ficha, la preparación de 50 mL, la dispensación de seis tubos de 8 mL y los criterios de homogeneidad, acondicionamiento, identificación y esterilización previstos. Explica qué evidencia sostiene esa valoración, qué resultado dejarías como pendiente hasta completar el control de esterilidad y por qué un medio aparentemente correcto no garantiza por sí solo su aptitud para uso posterior.
 
-[Escribe aquí tu interpretación técnica.]
+La preparación se realizó siguiendo la dosis indicada en la etiqueta (37 g/L). Para 50 mL se calcularon 1,85 g y se pesaron 1,85 g, por lo que la cantidad fue correcta.
+Se prepararon seis tubos con 8 mL cada uno, obteniendo un volumen total de 48 mL. El caldo presentó un color amarillento. También se realizó la esterilización en autoclave a 121 °C durante 15 minutos.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿El resultado obtenido y el procedimiento realizado cumplen el objetivo de obtener un medio de cultivo listo para la inoculación y el cultivo de bacterias? Justifica brevemente tu conclusión.
 
-[Escribe aquí tu conclusión.]
+Se cumplió el objetivo de preparar 50 mL de caldo BHI y distribuirlos en seis tubos de 8 mL. La masa pesada coincidió con la calculada y se realizó la esterilización en autoclave.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -238,36 +239,41 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué precaución específica tomaste al elegir los tapones o cierres de los tubos antes de introducirlos en el autoclave y qué consecuencias de seguridad habría tenido cerrarlos herméticamente?
 
-   [Respuesta del alumnado]
+   Los tubos se cerraron con tapones rojos, pero sin apretarlos completamente, para permitir la salida de presión durante la esterilización. Si se hubieran cerrado herméticamente, podría haberse acumulado presión en su interior y provocar la rotura de los tubos o accidentes.
 
 **2. Interpretación:** El procedimiento indica que no se debe añadir corrector de pH, pero que podría exigirse su comprobación. Si tuvieras que medir el pH del BHI reconstituido, ¿en qué momento exacto del procedimiento descrito lo harías y por qué sería un error medirlo *después* de que los tubos salgan del autoclave?
 
-   [Respuesta del alumnado]
+   El pH se comprobaría después de disolver completamente el BHI y antes de distribuirlo en los tubos y esterilizarlo. Medirlo después del autoclave podría no reflejar las condiciones iniciales de preparación.
 
 **3. Conclusiones:** Si dentro de unos días observaras que uno de los tubos almacenados presenta turbidez sin haber sido inoculado por nadie, ¿qué fallo en el procedimiento, material o equipo deducirías que ha ocurrido?
 
-   [Respuesta del alumnado]
+   La aparición de turbidez sin inoculación indicaría una posible contaminación. Podría deberse a una esterilización insuficiente, material contaminado o una manipulación inadecuada durante la preparación o conservación.
 
 **4. Aprendizaje y transferencia:** Imagina que en un laboratorio real te piden escalar esta preparación para hacer 150 tubos de 8 mL de BHI. ¿Cómo modificarías tus cálculos iniciales de masa y volumen total (incluyendo un margen de seguridad proporcional)?
 
-   [Respuesta del alumnado]
+   Para preparar 150 tubos de 8 mL:
+Volumen necesario: 150 × 8 = 1200 mL.
+Margen proporcional: 50 mL.
+Volumen total: 1250 mL.
+Masa de BHI: (37 × 1250) / 1000 = 46,25 g.
+Por tanto, necesitaría 46,25 g de BHI para preparar 1250 mL, manteniendo la misma concentración y el margen proporcional.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P07` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 07/10/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | [Individual / equipo; especifica] |
-| Medio, dosis y preparación | [BHI: fabricante/referencia, dosis de etiqueta, masa calculada/pesada y preparación de 50 mL] |
-| Dispensación y esterilización | [Seis tubos: volumen dispensado, identificación, ciclo y controles; indica incidencias y modalidad] |
-| Componentes, lotes y caducidades relevantes | [Completa] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y conservación | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Equipo de 4: Natalia, Diana, Pablo y Cristina. |
+| Medio, dosis y preparación | Caldo BHI, Condalab S.A., lote 608301. Dosis: 37 g/L. Masa calculada y pesada: 1,85 g. Volumen: 50 mL. |
+| Dispensación y esterilización | Seis tubos de 8 mL. Autoclave Presoclave III Plus, ciclo 4, 121ºC y 15 minutos. |
+| Componentes, lotes y caducidades relevantes | BHI, lote 608301. Caducidad no registrada |
+| Controles | Comprobación de la pesada, volumen, aspecto y registro del autoclave. |
+| Resultado | Se obtuvieron seis tubos de caldo BHI de color amarillento |
+| Interpretación | La preparación cumplió los cálculos previstos |
+| Incidencias y acciones correctoras | No se detectaron incidenciias |
+| Ruta de residuos y conservación | Residuos según las indicaciones del profesor |
+| Estado de entrega | Entregado |
 
 ---
