@@ -105,8 +105,8 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Cristina Llamazares Santiago
-- **Fecha de ejecución:** 04/10/2026
-- **Fecha de lectura, si procede:** 05/10/2026
+- **Fecha de ejecución:** 04/11/2026
+- **Fecha de lectura, si procede:** 05/11/2026
 - **Grupo:** 2º LCB
 - **Pareja de trabajo, si procede:** Pareja: Natalia Carrasco Jiménez
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
