@@ -125,10 +125,10 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 - **Fecha real de realización:** 28/10/2026
 - **Grupo:** 2º LCB
 - **Pareja o equipo, si procede:** Pareja: Natalia Carrasco Jiménez
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad y ruta realmente realizadas:** [Ejecución real supervisada, ruta A o B / demostración parcial / práctica detenida antes de abrir; especifica]
-- **Referencia de vial, registro o caso docente:** [Completa con el código autorizado; no incluyas datos sensibles]
-- **Responsable que autorizó y supervisó la ejecución:** [Completa]
+- **Rol o tarea principal que realizaste:** Participé en la identificación y manipulación del material de la práctica. Realicé tareas de rotulación de los tubos y manipulé la ampolla liofilizada durante el procedimiento de recuperación, trabajando junto con el mechero Bunsen.
+- **Modalidad y ruta realmente realizadas:** Ejecución real supervisada en el laboratorio de Microbiología. Se realizó la ruta B, consistente en recuperar una porción del cultivo liofilizado y conservar provisionalmente el polvo restante.
+- **Referencia de vial, registro o caso docente:** Ampolla CECT 40, identificada como BACILLUS
+- **Responsable que autorizó y supervisó la ejecución:** Profesor: Antonio Paredes de la sal
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -138,13 +138,15 @@ Enumera los recursos reales: incluye el tubo de BHI de 8 mL de P07 y el material
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Pinzas, asa o utensilio de siembra, gradilla y material estéril de manipulación. |
+| Equipos | Mechero Bunsen y sistema de incubación. |
+| Reactivos/materiales | Ampolla liofilizada CECT 40 (Bacillus), tubo con 8 mL de caldo BHI preparado en P07, tubo secundario estéril con tapón de rosca, algodón original de la ampolla y EPI utilizados. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel o envoltorios limpios | Urbanos o asimilables a los urbanos |
+| Material que haya estado en contacto con el cultivo | Biológicos o infecciosos |
+
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -154,9 +156,9 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Identifica el sistema de contención y la incubadora; anota los parámetros reales y su fuente: ficha de cepa o protocolo local] |
-| Características del producto o resultado final | [Indica la ruta A/B, el crecimiento observado y, para B, cómo quedó el remanente y dónde se almacenó; anota tiempos y límites. No afirmes pureza sin control] |
+| Cálculos (si procede) | No se realizaron cálculos de dosificación. |
+| Configuración de equipos (si procede) | Se utilizó un mechero Bunsen durante la práctica. Sistema de contención e incubadora. |
+| Características del producto o resultado final | Se realizó la ruta B con la cepa Bacillus CECT 40, utilizando el caldo BHI de 8 mL preparado en la práctica P07. Tras la incubación, los tubos presentaron una ligera turbidez, indicativa de crecimiento bacteriano y compatible con la recuperación de la cepa. Por tanto, la recuperación fue aparentemente satisfactoria. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
