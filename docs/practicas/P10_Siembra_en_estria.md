@@ -109,9 +109,9 @@ La descripción macroscópica debe limitarse a lo realmente observable: presenci
 - **Fecha de lectura, si procede:** 05/11/2026
 - **Grupo:** 2º LCB
 - **Pareja de trabajo, si procede:** Pareja: Natalia Carrasco Jiménez
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada; indica si fue individual o por parejas]
-- **Código autorizado del cultivo de trabajo de P08 y de la placa:** [Completa sin incluir datos sensibles]
+- **Rol o tarea principal que realizaste:** Participé en la preparación del material y del puesto de trabajo, en la manipulación del cultivo líquido procedente de P08 y en la realización de la siembra en estría sobre la placa de Petri. Colaboré con mi compañera siguiendo las indicaciones del profesor y manteniendo las condiciones de asepsia.
+- **Modalidad realmente realizada:** 	Ejecución real supervisada por parejas en el laboratorio de Microbiología.
+- **Código autorizado del cultivo de trabajo de P08 y de la placa:** Cultivo de trabajo procedente de la cepa Bacillus CECT 40, recuperada en P08. Código específico de la placa: no disponible en el registro.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -121,13 +121,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | Asa de siembra metálica, tubos de ensayo, gradilla y placas de Petri. |
+| Equipos | 	Mechero Bunsen e incubadora |
+| Reactivos/materiales | Cultivo líquido de Bacillus CECT 40 procedente de P08, medio de cultivo sólido (agar), guantes, desinfectante y material necesario para la limpieza del puesto de trabajo. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Papel y envoltorios limpios | Urbanos o asimilables a los urbanos |
+| Guantes utilizados y contaminados | Biológicos o infecciosos |
+| Placas de Petri con restos de cultivo | Biológicos o infecciosos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -137,9 +139,9 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) | No se realizaron cálculos matemáticos ni diluciones, ya que la práctica consistió en realizar una siembra en estría simple o continua para observar posteriormente el crecimiento bacteriano. |
+| Configuración de equipos (si procede) | Se utilizó un mechero Bunsen durante la manipulación del material y una estufa de incubación para el crecimiento del cultivo. |
+| Características del producto o resultado final | 	Se obtuvo una placa de Petri con crecimiento bacteriano procedente del cultivo líquido de Bacillus CECT 40 recuperado en la práctica P08. Tras la lectura se observaron colonias de color crema o blanquecino, de forma predominantemente circular y con diferentes tamaños. La distribución del crecimiento era irregular, siguiendo el recorrido de la siembra en estría. En algunas zonas las colonias aparecían agrupadas, mientras que en otras se encontraban más separadas y podían distinguirse individualmente. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
