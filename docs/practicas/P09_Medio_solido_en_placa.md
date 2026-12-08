@@ -113,10 +113,11 @@ El protocolo docente adjunto (Práctica 3) propone 125 mL como volumen aproximad
 - **Fecha real de realización:** 14/10/2026
 - **Grupo:** 2ºLCB
 - **Equipo de trabajo, si procede:** Pareja: Natalia Carrasco Jiménez
-- **Rol o tarea principal que realizaste:** Pesé 2,88 g de agar nutritivo en la balanza. Saqué el recipiente del autoclave. Junto al mechero Bunsen, realicé el flameado del borde del recipiente antes de verter el medio de cultivo en cada placa de Petri. Una vez finalizado el trasvase, volví a flamear el bode del recipiente.
-- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio de Microbiología. Mi compañera midió el agua en la probeta y la pasó al vaso de precipitados para calentarla en el microondas, añadió el agar nutritivo al vaso con el agua ya caliente y removió con una varilla. Calentó más el agua hasta ebullición y trasvasó la mezcla al bote. Después metió el bote en el autoclave
+- **Rol o tarea principal que realizaste:** Pesé 2,88 g de agar nutritivo en la balanza. Posteriormente, saqué el recipiente del autoclave y, junto al mechero Bunsen, flameé el borde antes de repartir el medio en las placas de Petri. Al finalizar el trasvase, volví a flamear el borde del recipiente.
+- **Modalidad realmente realizada:** Ejecución real supervisada en el laboratorio de Microbiología. Mi compañera midió 125 mL de agua destilada con la probeta, la calentó en el microondas y añadió el agar nutritivo. Después removió la mezcla con una varilla, volvió a calentarla hasta ebullición y la trasvasó al recipiente autoclavable, que posteriormente se introdujo en el autoclave.
 - **Nombre o código del medio preparado:** Agar nutritivo
-- **Volumen previsto:** `125 mL` de Agar nutritivo; el protocolo docente estima unas seis placas. Registra el volumen y número realmente obtenidos, si procede.
+- **Volumen previsto:** Volumen previsto: 125 mL.
+Resultado obtenido: 4 placas de Petri rellenas
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -126,9 +127,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Vidrio de reloj, espátula, probeta, varilla, vaso de precipitados, botella con tapón azul y material de dispensación realmente utilizado |
+| Instrumental | Vidrio de reloj, espátula, probeta, varilla de vidrio, vaso de precipitados, botella con tapón azul y material de dispensación utilizado |
 | Equipos | Balanza, microondas, autoclave, mechero Bunsen |
-| Reactivos/materiales | Agar nutritivo en polvo, agua destilada previamente calentada, recipiente autoclavable, seis placas estériles, etiquetas y EPI realmente utilizados (bata y guantes) |
+| Reactivos/materiales | Agar nutritivo en polvo, agua destilada previamente calentada, seis placas estériles, etiquetas y EPI realmente utilizados (bata y guantes) |
 
 | Residuo previsto | Tipo |
 |---|---|
@@ -142,7 +143,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | Dosificación del fabricante (g/L): 23g.  CÁLCULOS: 23g/L × 0,125 L = 2,875 g de polvo. Medición del agua: 125ml |
+| Cálculos (si procede) | Dosificación del fabricante (g/L): 23g/L.  CÁLCULOS: 23g/L × 0,125 L = 2,875 g de polvo. Medición del agua: 125 ml |
 | Configuración de equipos (si procede) | Balanza: Pocket Scale. Calentamiento en el microondas: 4 minutos. Autoclave: 1 hora, 121º. Agitación con varilla: 2 minutos |
 | Características del producto o resultado final | Volumen preparado: 125 mL. Placas obtenidas: 4 de 6 que tendríamos que haber rellenado. Aspecto: color amarillento. Gelificación: correcta, sin grumos. Identificación: Nombre de la pareja, fecha y medio de cultivo. Origen de datos: propios de la práctica y de la etiqueta del fabricante. Controles pendientes: Ninguno |
 
