@@ -195,19 +195,21 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Se obtuvieron 4 placas en lugar de las 6 previstas | Posibles pérdidas durante el trasvase o mayor cantidad de medio dispensada en cada placa. | Controlar mejor el volumen dispensado y las pérdidas durante el trasvase | Sí, afectó al número de placas obtenidas, aunque se consiguió preparar el medio y gelificarlo correctamente. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta si las placas obtenidas cumplen los criterios de fórmula, gelificación, homogeneidad, dispensación, identificación y control previstos. Explica qué evidencia sostiene esa valoración, qué resultado debe mantenerse pendiente hasta completar el control de esterilidad y por qué una placa aparentemente correcta no garantiza por sí sola su aptitud para uso posterior.
 
-[Escribe aquí tu interpretación técnica.]
+La fórmula se preparó correctamente, ya que para 125 mL y una dosificación de 23 g/L se necesitaban 2,875 g de agar nutritivo, y se pesaron 2,875 g. El medio presentó un color amarillento y una gelificación correcta, sin grumos visibles, lo que indica una disolución aparentemente homogénea.
+Sin embargo, solamente se obtuvieron cuatro placas de las seis previstas. Las placas quedaron identificadas con el nombre de la pareja, la fecha y el medio de cultivo.
+Aunque el aspecto y la solidificación fueron adecuados, queda pendiente confirmar la esterilidad mediante el control correspondiente. Una placa aparentemente correcta no garantiza que esté libre de microorganismos contaminantes, por lo que no puede considerarse apta para su utilización hasta completar los controles establecidos.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento y el medio obtenido permiten considerar alcanzado el objetivo de preparar 125 mL de Agar nutritivo en placa? Justifica tu valoración relacionándola con el resultado y señala cualquier limitación que condicione su uso.
 
-[Escribe aquí tu conclusión.]
+Se consiguió preparar 125 mL de agar nutritivo utilizando la cantidad de polvo calculada y obtener un medio con color amarillento y gelificación correcta. Por tanto, se alcanzó el objetivo de preparar el medio de cultivo. Sin embargo, solo se rellenaron cuatro placas de las seis previstas y queda pendiente comprobar su esterilidad antes de utilizarlas.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -215,36 +217,36 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué decisión sobre la fórmula, el agente gelificante o la dispensación consideras más crítica para obtener placas de calidad y cómo comprobaste que se realizó correctamente?
 
-   [Respuesta del alumnado]
+   Considero fundamental respetar la concentración indicada por el fabricante y realizar correctamente la dispensación. En esta práctica calculé que se necesitaban 2,875 g para 125 mL y pesé 2,875 g. Además, comprobé que el medio gelificó correctamente y no presentaba grumos visibles
 
 2. **Interpretación:** ¿Cómo interpretas la presencia de condensación excesiva en la tapa de las placas tras su solidificación, y qué impacto negativo puede tener en el momento de realizar una siembra por extensión o estría?
 
-   [Respuesta del alumnado]
+   La condensación excesiva indica que se ha acumulado agua en la tapa debido a diferencias de temperatura. Las gotas pueden caer sobre el agar, extender el inóculo y alterar la distribución de los microorganismos, dificultando el aislamiento de colonias durante la siembra.
 
 3. **Conclusiones:** ¿Qué datos mínimos de trazabilidad deben figurar obligatoriamente en el etiquetado de cada placa (o paquete de placas) para garantizar su correcta identificación y control de calidad a largo plazo?
 
-   [Respuesta del alumnado]
+   Deben aparecer el nombre del medio de cultivo, la fecha de preparación, el número de lote o identificador de preparación y la identificación de quien lo ha preparado. También debe poder relacionarse con el fabricante, el lote y la caducidad del producto utilizado.
 
 4. **Aprendizaje y transferencia:** ¿De qué manera la destreza adquirida en el manejo estéril durante el vertido de placas influirá en la precisión de tus futuras técnicas de inoculación y siembra?
 
-   [Respuesta del alumnado]
+   El manejo estéril aprendido me ayudará a evitar contaminaciones durante futuras siembras. El flameado del borde del recipiente y el trabajo junto al mechero Bunsen me han permitido practicar movimientos cuidadosos para mantener la asepsia durante la manipulación.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P09` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 14/10/2026 |
 | UD / RA / CE | `UD3 / RA03 / CE03.a–CE03.h` |
-| Agrupamiento | [Individual / equipo; especifica] |
-| Medio, fórmula, volumen y número de placas | [Agar nutritivo comercial; fabricante/dosis según etiqueta; 125 mL objetivo; número real de placas] |
-| Componentes, lotes y caducidades relevantes | [Producto en polvo, fabricante, lote, caducidad y dosis consultada] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y conservación | [Según PNT local; completa modalidad y ubicación, sin inferir condiciones] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja: Natalia Carrasco Jiménez |
+| Medio, fórmula, volumen y número de placas | Agar nutritivo comercial. Dosificación: 23 g/L. Volumen preparado: 125 mL. Cantidad pesada: 2,875g. Placas obtenidas:4. |
+| Componentes, lotes y caducidades relevantes | Agar nutritivo en polvo y agua destilada. Fabricante: Condalab. Lote: 111131. Caducidad: 11/2024 |
+| Controles | Comprobación visual del color, ausencia de grumos y gelificación. |
+| Resultado | Se obtuvieron 4 placas de agar nutritivo de color amarillento y con gelificación correcta. |
+| Interpretación | Preparación y gelificación aparentemente correctas, pero con menor número de placas del previsto. |
+| Incidencias y acciones correctoras | Se obtuvieron cuatro placas en lugar de seis. Se propone controlar las pérdidas y cantidad dispensada. |
+| Ruta de residuos y conservación | Conservar las placas |
+| Estado de entrega | Entregado |
 
 ---
 
