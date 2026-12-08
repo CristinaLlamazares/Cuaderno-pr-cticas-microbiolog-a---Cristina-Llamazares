@@ -262,19 +262,22 @@ La tinción con azul de metileno permitió observar con mayor contraste una mues
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Presencia de algunas burbujas en la preparación | Colocación del cubreobjetos | Colocar el cubreobjetos más lentamente y desde un borde | Parcialmente, ya que estas burbujas dificultaban la observación en algunas zonas. |
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción con azul de metileno aumentó el contraste y permitió observar mejor algunas estructuras. Se identificó con ayuda del profesor un organismo como Bosmina, además de partículas teñidas de azul-violeta.
+Los controles fueron adecuados, aunque aparecieron algunas burbujas. El colorante pudo modificar el aspecto de ciertas estructuras, por lo que la tinción no permite identificar por sí sola los organismos de forma definitiva.
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar la tinción vital directa con azul de metileno. Si realizaste la ruta centrifugada, describe por separado la preparación concentrada y teñida, y menciona sus límites. Sustenta tu conclusión con evidencias concretas.
 
-[Escribe aquí tu conclusión.]
+Se alcanzó el objetivo de preparar y observar una muestra teñida con azul de metileno. La tinción facilitó la observación de algunas estructuras y permitió distinguir un organismo identificado como Bosmina.
+Al compararla con P02, se comprobó que el colorante aumentaba el contraste y facilitaba la diferenciación visual de algunos elementos.
+
 
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -282,36 +285,39 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** Al preparar o recibir la solución de azul de metileno al 0,5 % p/v, ¿qué comprobaste sobre la pesada, el volumen final de 100 mL, la etiqueta y la FDS? Si no la preparaste, indica quién proporcionó la solución y qué verificaste antes de usarla.
 
-   [Respuesta del alumnado]
+   La solución de azul de metileno fue proporcionada para la práctica. Comprobé que estaba identificada y que no estaba caducada. No realicé personalmente su preparación ni la pesada del colorante.
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
-   [Respuesta del alumnado]
+   La preparación teñida presentó mayor contraste y permitió distinguir mejor algunas estructuras de Bosmina y partículas azul-violeta. Sin embargo, la coloración podía dificultar la interpretación de algunas zonas y no permitía confirmar por sí sola la identificación.
 
 3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   [Respuesta del alumnado]
+   En P02, la preparación en fresco permitió observar restos orgánicos y partículas. En P03, la tinción aumentó el contraste y facilitó la observación de algunas estructuras. Ambas técnicas son complementarias.
 
 4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
-   [Respuesta del alumnado]
+  Sin tinción y sin centrifugar: para observar organismos y su posible movimiento.
+Sin tinción y centrifugada: para concentrar elementos poco abundantes.
+Teñida y sin centrifugar: para aumentar el contraste y distinguir estructuras.
+Teñida y centrifugada: para concentrar y visualizar mejor determinados elementos, sin valorar su movilidad ni viabilidad.
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 01/10/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Reactivo y lote o referencia | [Completa] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 10] |
-| Interpretación | [Resume o enlaza al apartado 13] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja: Natalia Carrasco Jiménez |
+| Modalidad y origen de la muestra o evidencia | Preparación docente teñida. Agua estancada del río Guadiana (Mérida). |
+| Reactivo y lote o referencia | Azul de metileno. Lote no registrado |
+| Controles | Reactivo vigente, contraste y enfoques adecuados. Algunas burbujas |
+| Resultado | Observación de Bosmina y partículas azul-violeta |
+| Interpretación | La tinción aumentó el contraste respecto a P02 |
+| Incidencias y acciones correctoras | Algunas burbujas y dificultad inicial de observación |
+| Ruta de residuos aplicada | Portaobjetos: Contenedor amarillo de residuos cortopunzantes |
+| Estado de entrega | Entregado |
 
 ## Referencia técnica
 
