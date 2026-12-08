@@ -216,19 +216,20 @@ Registra datos de la ejecución real o indica si la actividad se detuvo antes de
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | Ninguna | Ninguna | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la trazabilidad y el resultado del tubo de BHI a partir de los registros y controles disponibles. Distingue crecimiento observado, viabilidad confirmada y pureza; explica cómo una desviación, ausencia de crecimiento o dato no disponible cambia la decisión profesional.
 
-[Escribe aquí tu interpretación técnica.]
+Tras sacar los tubos de la incubadora, se observó turbidez en el caldo BHI y acumulación de material blanquecino en el fondo, indicios de crecimiento bacteriano de Bacillus CECT 40. Durante el procedimiento se mantuvieron condiciones de asepsia para evitar contaminaciones y no se observaron signos evidentes de contaminación. Por tanto, el resultado fue compatible con una recuperación satisfactoria de la cepa.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento seguido y el resultado obtenido permitieron alcanzar el objetivo de recuperar la cepa en BHI líquido? Si aplicaste B, valora además si el remanente puede considerarse una reserva fiable. Justifica ambas valoraciones.
 
-[Escribe aquí tu conclusión.]
+Se consiguió recuperar aparentemente la cepa Bacillus CECT 40 en caldo BHI mediante la ruta B. Tras la incubación, se observó turbidez y material blanquecino en el fondo de los tubos, lo que indicó crecimiento bacteriano.
+El procedimiento se realizó manteniendo condiciones de asepsia, evitando incidencias durante la manipulación. Por tanto, se considera alcanzado el objetivo de recuperación inicial de la cepa.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -236,35 +237,35 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** ¿Qué verificaste antes de abrir la ampolla y por qué debe comprobarse que el BHI de P07 es adecuado para esa cepa? Si aplicaste B, ¿cómo evitaste contaminar o dispersar el polvo?
 
-   [Respuesta del alumnado]
+   Antes de comenzar, se identificó la ampolla como Bacillus CECT 40 y se preparó el material necesario. Es importante comprobar que el caldo BHI sea adecuado para la cepa porque debe permitir su recuperación y crecimiento. Durante la manipulación se trabajó en un área de asepsia para evitar contaminaciones y se procuró mantener el material en condiciones estériles.
 
 2. **Interpretación:** ¿Qué evidencias permiten valorar crecimiento, viabilidad y pureza, y qué limitación tiene observar solo el aspecto del caldo?
 
-   [Respuesta del alumnado]
+   Después de la incubación se observó turbidez y material blanquecino en el fondo de los tubos, lo que indica crecimiento bacteriano y es compatible con la viabilidad de la cepa. Se trabajó en condiciones de asepsia y no se observaron signos evidentes de contaminación. Sin embargo, el aspecto del caldo por sí solo no permite confirmar completamente la pureza del cultivo.
 
 3. **Conclusiones:** ¿Qué decisión profesional tomarías con el resultado y los controles disponibles: continuar, repetir, detener o escalar? Explica el criterio aplicado.
 
-   [Respuesta del alumnado]
+   Continuaría con los controles de identificación y pureza establecidos por el laboratorio, ya que se observó crecimiento después de la incubación. No utilizaría todavía el cultivo como cultivo de trabajo hasta comprobar que corresponde a la cepa esperada y que no presenta contaminación. También comunicaría que el remanente de la ruta B tiene una conservación provisional
 
 4. **Aprendizaje y transferencia:** ¿Qué principio de trazabilidad o bioseguridad aplicarás cuando trabajes con material conservado, medios de cultivo o resultados de identificación en prácticas posteriores?
 
-   [Respuesta del alumnado]
+   Aplicaré siempre una correcta identificación de las muestras y los medios de cultivo, registraré las fechas y los datos de los productos utilizados y trabajaré manteniendo las condiciones de asepsia. También tendré en cuenta que un resultado aparentemente correcto debe valorarse mediante los controles correspondientes antes de utilizarlo.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 28/10/2026 |
 | UD / RA / CE | `UD3 / RA03-RA04 / CE03.d–CE03.h; CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja / equipo; especifica] |
-| Modalidad y origen de la evidencia | [Completa] |
-| Referencia autorizada de protocolo o caso | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
-| Ruta de residuos o devolución del material | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja: Natalia Carrasco Jiménez. |
+| Modalidad y origen de la evidencia | Ejecución real supervisada. Ruta B. Evidencias fotográficas. |
+| Referencia autorizada de protocolo o caso | Ampolla CECT 40, identificada como Bacillus. Procedimiento docente supervisado. |
+| Controles | Observación del aspecto del caldo BHI después de la incubación. Se observó turbidez y material blanquecino en el fondo. No se dispone de resultados de controles específicos de pureza. |
+| Resultado | Recuperación aparentemente satisfactoria de Bacillus en caldo BHI, con signos de crecimiento tras la incubación. |
+| Interpretación | Resultado compatible con crecimiento bacteriano. Se trabajó en condiciones de asepsia y no se observaron signos evidentes de contaminación. La pureza requiere confirmación mediante controles específicos. |
+| Incidencias, medidas y escalado | No se detectaron incidencias durante la recuperación. Se mantuvieron las condiciones de asepsia. |
+| Ruta de residuos o devolución del material | Según el procedimiento de gestión de residuos biológicos y material punzocortante establecido por el centro. |
+| Estado de entrega | Entregado |
 
 ---
