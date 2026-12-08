@@ -175,13 +175,13 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | Se siguió el procedimiento indicado por el profesor y se mantuvieron las condiciones de asepsia durante la manipulación | No fue necesario aplicar medidas correctoras. | No. No se observaron incidencias que afectaran al desarrollo de la siembra ni al crecimiento observado. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
-[Escribe aquí tu interpretación técnica.]
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -195,36 +195,36 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento.** ¿Por qué es crítico el tiempo de enfriamiento del asa de siembra tras esterilizarla a la llama, y cómo te aseguraste de hacerlo correctamente sin comprometer la zona de esterilidad?
 
-[Respuesta del alumnado]
+Es importante dejar enfriar el asa después de esterilizarla a la llama porque, si se utiliza todavía caliente, puede destruir los microorganismos del inóculo e impedir que crezcan correctamente en el medio de cultivo. Para evitarlo, hay que esperar unos segundos antes de realizar la siembra, manteniendo el asa dentro de la zona de trabajo aséptica y evitando tocar superficies que puedan contaminarla.
 
 **2. Interpretación.** Si aparecen colonias con morfologías claramente distintas a lo largo de las estrías, ¿qué evidencia visual te ayudaría a discernir si el cultivo líquido original era mixto o si hubo una contaminación ambiental durante la apertura de la placa?
 
-[Respuesta del alumnado]
+Me fijaría en la distribución y las características de las colonias. Si aparecen diferentes tipos de colonias repartidos por distintas zonas de las estrías, podría indicar que el cultivo líquido original contenía más de un microorganismo. En cambio, si aparece una colonia aislada, alejada del recorrido de la siembra o cerca del borde de la placa, podría tratarse de una posible contaminación ambiental durante la manipulación. Sin embargo, la observación visual no permite confirmarlo definitivamente y serían necesarios controles adicionales.
 
 **3. Conclusiones.** Basándote en la presencia, cantidad y separación de las colonias aisladas, ¿qué puedes concluir de forma definitiva sobre la viabilidad y la concentración del cultivo líquido de partida?
 
-[Respuesta del alumnado]
+La presencia de colonias demuestra que había microorganismos viables en el cultivo líquido de partida, capaces de crecer en el medio sólido utilizado. La separación de algunas colonias indica que la siembra permitió distribuir el inóculo por la superficie del agar. Sin embargo, no se puede determinar la concentración exacta del cultivo inicial únicamente mediante esta técnica, ya que no se realizó un recuento cuantitativo ni se utilizaron diluciones seriadas. Tampoco se puede confirmar la pureza solo por el aspecto de las colonias.
 
 **4. Aprendizaje y transferencia.** Si tuvieras que redactar el Procedimiento Normalizado de Trabajo (PNT) para enseñar esta siembra continua a un técnico recién contratado, ¿qué «vicio» procedimental o error de postura destacarías como el más urgente de prevenir desde el primer intento?
 
-[Respuesta del alumnado]
+El error que destacaría sería tocar accidentalmente el asa de siembra con superficies que no estén esterilizadas o acercarla a zonas que puedan contaminarla. También insistiría en no ejercer demasiada presión sobre el agar, porque se podría perforar o dañar su superficie y dificultar el crecimiento. Es fundamental mantener una postura cómoda, trabajar con movimientos controlados y evitar dejar la placa abierta más tiempo del necesario para reducir el riesgo de contaminación.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P10` |
-| Fecha de ejecución / lectura | [Completa] |
+| Fecha de ejecución / lectura | 04/11/2026 – 05/11/2026 |
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Placa, medio y referencia autorizada | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y estado final de la placa | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | 	Pareja: Natalia Carrasco Jiménez. |
+| Modalidad y origen del material o evidencia | Ejecución real supervisada por parejas. Cultivo líquido procedente de la recuperación de Bacillus CECT 40 realizada en P08. Evidencias fotográficas de la práctica. |
+| Placa, medio y referencia autorizada | Placa de Petri con medio de cultivo sólido (agar), inoculada a partir del cultivo líquido de Bacillus CECT 40 procedente de P08. |
+| Controles | Se comprobó el material y se mantuvieron las condiciones de asepsia durante la manipulación. Se realizó una lectura macroscópica de la placa, observando la presencia, distribución, forma y aspecto de las colonias. |
+| Resultado | 	Crecimiento de colonias de color crema o blanquecino, de forma predominantemente circular y tamaños variados, distribuidas siguiendo el recorrido de la siembra. |
+| Interpretación | Resultado compatible con crecimiento bacteriano y con la realización de la siembra en estría. La observación macroscópica no permite confirmar por sí sola la identidad ni la pureza del cultivo. |
+| Incidencias, medidas y escalado |	No se detectaron incidencias durante la práctica. No fue necesario aplicar medidas correctoras. |
+| Ruta de residuos y estado final de la placa | El material contaminado se gestionó como residuo biológico siguiendo las normas del laboratorio. La placa quedó destinada a la gestión establecida por el centro. |
+| Estado de entrega | Entregado |
 
 ## 16. Fuentes técnicas y documentales
 
