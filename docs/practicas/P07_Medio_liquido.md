@@ -149,7 +149,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | Dosis: 37g/L de BHI. Volumen a preparar: 50 mL. Cálculo:(37g x 50 mL)/1000mL = 1,85g . Masa teórica: 1,85g. Masa realmente pesada: g .Comprobación del volumen: 6 x 8 = 48mL. Margen:50-480 = 2 mL. |
+| Cálculos (si procede) | Dosis: 37g/L de BHI. Volumen a preparar: 50 mL. Cálculo:(37g x 50 mL)/1000mL = 1,85g . Masa teórica: 1,85g. Masa realmente pesada: g .Comprobación del volumen: 6 x 8 = 48mL. Margen:50-48 = 2 mL. |
 | Configuración de equipos (si procede) | Marca de la balanza: Pocket Scale. Material de dispensación: pipeta y cucharilla. Marca autoclave: PRESOCLAVE III PLUS.  Ciclo 4. Temperatura: 121º. Tiempo: 15 minutos. Controles reales: resgistro del autoclave y aspecto organoléptico. |
 | Características del producto o resultado final | 6 tubos. 8 ml de la mezcla en cada tubo. Líquido de color amarillento. Control organoléptico cuando los tubos salgan del autoclave, debemos comprobar el aspecto, el color y que no haya perdido volumen. |
 
