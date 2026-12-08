@@ -34,8 +34,8 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Fecha de lectura o revisión | 24/11/2026 |
 | Rol desempeñado | Operadora: Realicé directamente las técnicas de siembra y la manipulación del instrumental durante la práctica, junto con mi pareja Natalia. |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
-| Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
-| Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
+| Cultivo previo y colonia asignada | Bacillus CECT 40. Se utilizó una colonia de este cultivo como inóculo para las tres siembras. |
+| Códigos de los tubos A, B y C | Los tubos se prepararon en prácticas anteriores |
 
 ---
 
@@ -62,7 +62,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
+> Mi objetivo técnico en esta práctica es realizar correctamente y de forma aséptica las técnicas de siembra por estría en superficie, por picadura y combinando ambas, utilizando el mismo cultivo de Bacillus CECT 40, para aprender a diferenciar los patrones de crecimiento que se obtienen en cada tubo.
 
 ---
 
@@ -90,11 +90,11 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| La sesión se realiza de forma real y supervisada | [ ] | [Escribe aquí] |
-| Dispongo de los EPI requeridos y del puesto preparado | [ ] | [Escribe aquí] |
-| He identificado los tres tubos, sus medios y códigos de trazabilidad | [ ] | [Escribe aquí] |
-| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [ ] | [Escribe aquí] |
-| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [ ] | [Escribe aquí] |
+| La sesión se realiza de forma real y supervisada | Sí ] | Práctica realizada en el laboratorio docente bajo supervisión. |
+| Dispongo de los EPI requeridos y del puesto preparado | Sí  | En las imágenes se aprecia |
+| He identificado los tres tubos, sus medios y códigos de trazabilidad | Sí  | Se identificaron los tubos A y C como tubos con agar inclinado y el B como tubo con agar recto.  |
+| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | Sí | Cultivo previo: Bacillus CECT 40. |
+| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | Sí  | Todo se depositó según las indicaciones del profesor. |
 
 ---
 
@@ -111,7 +111,7 @@ Antes de realizar o revisar la actividad, responde:
 
 > ¿Qué diferencias esperas entre los tres patrones de siembra y qué información adicional necesitarías para interpretar los crecimientos con seguridad?
 
-[Escribe aquí. Relaciona la predicción con las tres trayectorias de siembra.]
+Antes de realizar la práctica, esperaba observar diferencias en el crecimiento de Bacillus CECT 40 según la técnica de siembra utilizada. En el tubo A, con agar inclinado, esperaba observar crecimiento a lo largo de la estría superficial en zigzag. En el tubo B, con agar recto, esperaba observar crecimiento siguiendo la trayectoria de la picadura en profundidad. En el tubo C, con agar inclinado, esperaba encontrar crecimiento tanto en el recorrido de la picadura como en la estría superficial.
 
 ---
 
@@ -186,16 +186,16 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Técnica asignada al tubo A | Estría en superficie inclinada |
 | Técnica asignada al tubo B | Picadura en tubo recto |
 | Técnica asignada al tubo C | Picadura seguida de estría |
-| Cultivo previo y colonia asignada | [Código autorizado comunicado por el docente] |
+| Cultivo previo y colonia asignada | Bacillus CECT 40. |
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
-| Controles o comparación docente | [Indica control previsto o «No aplica»] |
-| Límite de lectura indicado para la sesión | [Escribe aquí] |
+| Controles o comparación docente | El profesor ha estado controlando cada paso que hacíamos del procedimiento. |
+| Límite de lectura indicado para la sesión | La fecha de lectura fue seis días después |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
 > Indica la medida de seguridad que consideras más importante para esta actividad y explica brevemente por qué.
 
-[Escribe aquí]
+La medida de seguridad más importante es mantener una correcta técnica aséptica durante toda la práctica, evitando la contaminación de las muestras y el contacto accidental con el material biológico. También es fundamental utilizar los equipos de protección individual, manipular correctamente el instrumental y mantener los tubos abiertos el menor tiempo posible. De esta manera se reduce el riesgo de contaminación y de exposición al material microbiológico.
 
 ---
 
@@ -207,13 +207,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Incluye la colonia asignada y tres tubos con medio sólido: A y C inclinados; B recto.] |
+| Instrumental | Asa de siembra, gradilla para colocar los tubos, placas |
+| Equipos | Mechero Bunsen |
+| Reactivos/materiales | Cultivo docente previo con una colonia asignada, dos tubos con agar inclinado (A y C), un tubo con agar recto (B), guantes, bata y material de desinfección. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Material desechable contaminado con muestras microbiológicas | Biológicos o infecciosos |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -223,9 +223,9 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe A: estría superficial; B: crecimiento en la trayectoria recta; C: picadura y superficie estriada por separado. Indica controles y limitaciones.] |
+| Cálculos (si procede) | No se realizaron cálculos |
+| Configuración de equipos (si procede) | Mechero Bunsen. Incubadora |
+| Características del producto o resultado final | A: Se observó crecimiento microbiano distribuido sobre la superficie del medio de cultivo, siguiendo el patrón de estría superficial. El crecimiento permitió valorar la distribución y el aislamiento de las colonias; B: Se observó crecimiento microbiano siguiendo la trayectoria recta de inoculación, lo que permitió identificar el desarrollo a lo largo de la línea de siembra;  C: Se diferenciaron dos patrones de crecimiento: uno correspondiente a la picadura (crecimiento en profundidad dentro del medio) y otro a la superficie estriada (crecimiento sobre la superficie del medio). Controles: Se utilizaron las condiciones de incubación establecidas y se consideró la necesidad de controles negativos de esterilidad para comprobar que el crecimiento observado no procedía de contaminación externa. Limitaciones: La interpretación se basó en las características macroscópicas del crecimiento. No se realizaron pruebas de identificación microbiana, por lo que no es posible determinar la especie ni confirmar la pureza de los cultivos únicamente mediante su aspecto. Además, el crecimiento puede verse condicionado por el medio utilizado y las condiciones de incubación. |
 
 ## 10. Evidencias visuales
 
@@ -302,7 +302,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias | Ninguno | Se siguió el procedimiento establecido y se mantuvieron las condiciones de trabajo indicadas | No aplica | No se observaron alteraciones  |
 
 ---
 
@@ -316,7 +316,11 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+Los resultados obtenidos muestran diferencias en los patrones de crecimiento de los tres tubos. En el tubo A se observó crecimiento siguiendo la técnica de estría superficial, mientras que en el tubo B el crecimiento se distribuyó a lo largo de la trayectoria recta de inoculación. En el tubo C se diferenciaron dos zonas: crecimiento en profundidad siguiendo el canal de picadura y crecimiento superficial siguiendo la estría realizada sobre el medio inclinado.
+
+La interpretación se fundamenta en la observación macroscópica de los medios después de la incubación. Para respaldar completamente los resultados sería necesario disponer del registro de los controles de esterilidad, la composición de los medios, las condiciones de incubación y el tiempo transcurrido hasta la lectura.
+
+Estas observaciones permiten comparar las técnicas de inoculación y los patrones de crecimiento obtenidos, pero no permiten identificar el microorganismo, determinar su metabolismo ni confirmar su movilidad. Tampoco permiten establecer por sí solas que los tres cultivos sean completamente puros.
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
@@ -328,7 +332,11 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+La práctica permitió comprobar la aplicación de tres técnicas de inoculación diferentes y observar los patrones de crecimiento asociados a cada una. Los resultados de los tubos A, B y C permitieron distinguir el crecimiento superficial, el crecimiento siguiendo una trayectoria recta y la combinación de crecimiento en profundidad y en superficie.
+
+Por tanto, se considera que el objetivo de la práctica se ha cumplido desde el punto de vista de la ejecución y comparación de las técnicas, siempre que las trayectorias observadas correspondan a las inoculaciones realizadas correctamente.
+
+Como limitación, la observación visual del crecimiento no permite identificar el microorganismo ni extraer conclusiones metabólicas sin pruebas complementarias específicas.
 
 ---
 
@@ -338,19 +346,19 @@ Redacta una interpretación breve y fundamentada:
 
 **1. Procedimiento — Integridad de la trayectoria.** Durante la picadura en el tubo B y la zona profunda del tubo C, ¿por qué se debe retirar el hilo exactamente por el mismo canal de entrada, sin perforar el vidrio del fondo ni realizar movimientos laterales?
 
-   [Respuesta]
+   Retirar el hilo por el mismo canal de entrada permite mantener una trayectoria única y evitar alteraciones en el agar. Los movimientos laterales podrían ensanchar o deformar el canal, dificultando la interpretación del crecimiento. Además, evitar tocar el fondo del tubo o perforar el vidrio reduce el riesgo de rotura, contaminación y accidentes durante la manipulación.
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
-   [Respuesta]
+   Una discrepancia evidente entre los tubos debe interpretarse con cautela. Aunque procedan de una misma colonia, pueden existir diferencias debidas a errores de inoculación, variaciones en la cantidad de inóculo, daños en el medio o condiciones de incubación. Por ello, no se debe atribuir automáticamente la discrepancia a características biológicas del microorganismo. Sería necesario revisar el procedimiento, los controles y la trazabilidad antes de establecer conclusiones.
 
 **3. Conclusiones — Evaluación de la destreza motriz y el control del instrumental.** A partir de tu desempeño real al manipular el asa y el hilo recto en los tres tubos, ¿qué evidencia física en el agar (ausencia de desgarros, canal único centrado y profundidad controlada sin tocar el fondo) te permite concluir que has dominado las tres trayectorias mecánicas de inoculación?
 
-   [Respuesta]
+   La correcta ejecución de las técnicas se puede valorar mediante la observación de trayectorias definidas, ausencia de desgarros importantes en el agar, un canal de picadura único y centrado y una profundidad controlada. Estas evidencias indican un manejo adecuado del instrumental y un buen control del movimiento. No obstante, la valoración debe basarse en la observación real de los tubos y no únicamente en el resultado del crecimiento.
 
 **4. Aprendizaje y transferencia — Aplicación a medios bioquímicos diferenciales.** La técnica combinada de picadura y estría (tubo C) es la base de medios como el agar TSI o KIA. ¿Cómo te ayudará el dominio de esta doble trayectoria a evitar falsos positivos o lecturas erróneas cuando evalúes fermentaciones o producción de gases en el futuro?
 
-   [Respuesta]
+  El dominio de la técnica combinada de picadura y estría permite realizar inoculaciones diferenciadas y facilita la interpretación posterior de los resultados en medios como TSI o KIA. Una trayectoria incorrecta podría provocar alteraciones en la distribución del crecimiento o dificultar la lectura de las reacciones. Por ello, es importante mantener una picadura recta y una estría superficial diferenciada, evitando confundir alteraciones mecánicas con cambios producidos por reacciones bioquímicas.
 
 ---
 
@@ -361,13 +369,13 @@ Redacta una interpretación breve y fundamentada:
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P11 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Fecha de entrega | 18/11/2026 |
+| Enlace o ubicación de las evidencias | Fotografías de los tubos A, B y C y registro de observaciones. |
 | Modalidad declarada | Ejecución real supervisada |
-| Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Procedimiento técnico consultado | PNT-010. Manipulación aséptica en bacteriología, v1.2(#pnt-010) |
+| Control o referencia utilizada | 	Registro de los medios de cultivo y controles de esterilidad disponibles en la práctica. |
+| Ruta de residuos o cierre de actividad | Eliminación de los cultivos y materiales contaminados siguiendo el protocolo de gestión de residuos biológicos del centro. |
+| Autoevaluación | Logrado |
 
 ---
 
