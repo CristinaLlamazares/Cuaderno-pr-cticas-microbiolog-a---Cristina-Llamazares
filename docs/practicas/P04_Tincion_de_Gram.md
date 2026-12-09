@@ -113,7 +113,7 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | Portaobjetos, asa de siembra, pipeta Pasteur, papel de filtro, puente de tinción, frasco lavador, cubeta u otro, papel de filtro y aceite de inmersión. |
+| Instrumental | Portaobjetos, asa de siembra, pipeta Pasteur, papel de filtro, puente de tinción, frasco lavador, cubeta u otro. |
 | Equipos | Microscopio óptico. Objetivos utilizados: 40x y 100x con aceite de inmersión; mechero Bunsen solo si está autorizado |
 | Reactivos/materiales | Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI (bata y guantes), recipiente de residuos |
 
