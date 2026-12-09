@@ -180,18 +180,18 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 | Elemento | Registro del alumnado |
 | --- | --- |
 | Objetivo de la actividad | Preparar diez patrones químicos de turbidez de McFarland según la tabla de P15. |
-| Código del lote docente | [Escribe aquí] |
-| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad y lote | [Escribe aquí] |
-| Fecha de preparación | [dd/mm/aaaa] |
-| Profesorado responsable de autorizar la preparación | [Escribe aquí] |
+| Código del lote docente | No facilitado |
+| Ácido sulfúrico: concentración inicial, base/unidad y densidad cuando corresponda | Solución madre de ácido sulfúrico. Se utilizaron 4,4 mL de solución madre y 105,6 mL de agua destilada, obteniendo 110 mL de disolución. |
+| Cloruro de bario dihidratado: identidad y lote | Cloruro de bario dihidratado (BaCl₂·2H₂O) |
+| Fecha de preparación | 02/12/2026 |
+| Profesorado responsable de autorizar la preparación | Antonio José Paredes de la Sal |
 | Material biológico utilizado | No se utiliza en esta práctica. |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
 
 > Nombra un riesgo químico de los reactivos y la medida de control indicada por el profesorado en las FDS y la evaluación de riesgos.
 
-[Escribe aquí]
+Uno de los riesgos químicos es la toxicidad del cloruro de bario dihidratado, que puede resultar perjudicial si se ingiere o entra en contacto con el organismo. Para evitar riesgos, se deben utilizar los equipos de protección individual indicados, evitar el contacto directo con el producto y seguir las instrucciones del profesorado y las fichas de datos de seguridad (FDS). Además, el ácido sulfúrico puede provocar quemaduras, por lo que debe manipularse con precaución y bajo supervisión.
 
 ---
 
@@ -203,13 +203,16 @@ Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» 
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | 	Vasos de precipitados, diez tubos de ensayo de 15 mL, gradilla, micropipetas y puntas compatibles, y material de pesaje. |
+| Equipos | Balanza |
+| Reactivos/materiales | Cloruro de bario dihidratado, solución madre de ácido sulfúrico, agua destilada y tubos de ensayo. |
 
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
+| Restos de disolución de cloruro de bario y mezclas que contienen bario | Residuo químico específico con bario. |
+| Restos de disolución de ácido sulfúrico | Residuo químico ácido |
+| Puntas de micropipeta contaminadas con reactivos | Residuo químico |
+
 
 **Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
 
@@ -221,9 +224,9 @@ Registra los datos de la preparación real realizada. Escribe «No aplica» en c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) |  |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Cálculos (si procede) | Para preparar el ácido sulfúrico se mezclaron 4,4 mL de solución madre con 105,6 mL de agua destilada, obteniendo un volumen total de 110 mL. Para preparar el cloruro de bario dihidratado se pesaron 0,0705 g en la balanza y se disolvieron en 6 mL de agua destilada. Posteriormente, se distribuyeron los volúmenes correspondientes de ambas disoluciones en los diez tubos, siguiendo la tabla de McFarland. |
+| Configuración de equipos (si procede) |	Se utilizó la balanza para pesar el cloruro de bario dihidratado y micropipetas para medir y transferir los volúmenes de las disoluciones. No se dispone de datos de configuración adicionales de los equipos. |
+| Características del producto o resultado final | Se obtuvieron diez patrones químicos de turbidez, con diferentes proporciones de cloruro de bario y ácido sulfúrico. La reacción produjo una suspensión blanquecina de sulfato de bario, generando un gradiente de turbidez entre los tubos. |
 
 ## 10. Evidencias visuales
 
