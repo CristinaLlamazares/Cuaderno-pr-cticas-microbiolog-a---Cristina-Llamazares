@@ -287,7 +287,7 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias | No se identificaron riesgos adicionales a los propios de la manipulación de los reactivos químicos. | Se siguieron las indicaciones del profesorado y el procedimiento establecido. | No aplica | No se observaron incidencias que afectaran a la preparación. |
 
 ---
 
@@ -302,7 +302,13 @@ Redacta una interpretación breve y fundamentada:
 3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
 4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
 
-[Escribe aquí]
+La preparación de los diez tubos permitió obtener una serie de patrones químicos con diferentes grados de turbidez. Según la tabla, la turbidez debía aumentar progresivamente desde el nivel 0,5 hasta el nivel 9, debido al incremento de la proporción de cloruro de bario respecto al ácido sulfúrico.
+
+Las etiquetas y los volúmenes establecidos en la tabla permiten identificar cada tubo y relacionarlo con su nivel correspondiente, siempre que se mantenga correctamente el orden durante la preparación.
+
+La turbidez se puede valorar visualmente observando las diferencias entre los tubos, aunque esta observación es subjetiva y depende de factores como la iluminación y la percepción de cada persona. Además, esta escala no permite conocer la concentración de bacterias ni determinar su viabilidad, ya que se obtiene mediante una reacción química entre cloruro de bario y ácido sulfúrico que produce sulfato de bario en suspensión.
+
+No se registraron desviaciones durante el procedimiento que impidieran realizar la preparación prevista.
 
 > **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 
@@ -314,7 +320,9 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
 
-[Escribe aquí]
+La práctica permitió cumplir el objetivo de preparar una escala de diez patrones químicos de turbidez de McFarland. Se realizaron las dos disoluciones necesarias y posteriormente se distribuyeron sus volúmenes en los tubos correspondientes utilizando micropipetas y siguiendo la tabla establecida.
+
+La preparación permitió observar cómo las diferentes proporciones de los reactivos generan distintos grados de turbidez. Además, la práctica me ayudó a mejorar el manejo de las micropipetas, la precisión en la medición de volúmenes y la importancia de seguir un procedimiento ordenado y respetar las normas de seguridad del laboratorio.
 
 ---
 
@@ -324,19 +332,19 @@ Redacta una interpretación breve y fundamentada:
 
 1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
 
-   [Respuesta]
+   La serie de patrones se prepara mezclando diferentes volúmenes de una disolución de cloruro de bario dihidratado con una disolución de ácido sulfúrico, siguiendo las cantidades indicadas en la tabla para cada tubo. Se diferencia de una dilución seriada porque en esta práctica se mezclan dos reactivos químicos para producir distintos grados de turbidez, mientras que en una dilución seriada se realizan diluciones sucesivas de una muestra que contiene microorganismos para reducir progresivamente su concentración y facilitar su recuento.
 
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
 
-   [Respuesta]
+   El gradiente de turbidez permite comparar visualmente diferentes niveles de opacidad entre los tubos y sirve como referencia para valorar la turbidez de otras suspensiones. Sin embargo, no proporciona información sobre la cantidad de microorganismos, su viabilidad, su pureza ni su capacidad de crecimiento, ya que los patrones preparados contienen únicamente productos de una reacción química.
 
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
 
-   [Respuesta]
+   Es importante que coincidan para evitar errores de identificación, confusiones entre los niveles y una distribución incorrecta de los volúmenes. Antes de preparar la serie, se identificaron los diez tubos y se comprobó su correspondencia con los diez niveles de la tabla, para añadir a cada uno las cantidades adecuadas de ambas disoluciones.
 
 4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
 
-   [Respuesta]
+   El ácido sulfúrico debe añadirse lentamente al agua porque su dilución libera una gran cantidad de calor. Si se añade agua directamente sobre el ácido, puede producirse un calentamiento brusco y salpicaduras que provoquen quemaduras. Para evitarlo, se deben utilizar los EPI indicados en las FDS, como bata, guantes adecuados y gafas de protección, trabajar bajo la supervisión del profesorado y añadir el ácido poco a poco, siguiendo las normas de seguridad del laboratorio.
 
 ---
 
@@ -347,15 +355,15 @@ Redacta una interpretación breve y fundamentada:
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P15 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Fecha de entrega | 02/12/2026 |
+| Enlace o ubicación de las evidencias | Cuaderno de prácticas y registro de la preparación realizada en el laboratorio. |
 | Procedimiento aplicado | Procedimiento específico de P15 |
-| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
-| Cálculos y fecha de preparación | [Escribe aquí] |
-| Código del lote y niveles preparados | [Escribe aquí] |
-| Incidencias y decisión sobre el producto | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | Solución madre de ácido sulfúrico. Se utilizaron 4,4 mL para preparar 110 mL de disolución |
+| Cloruro de bario dihidratado: identidad, lote y FDS | Cloruro de bario dihidratado (BaCl₂·2H₂O) |
+| Cálculos y fecha de preparación | Preparación de ambas disoluciones y distribución de volúmenes según la tabla. Fecha: 02/12/2026. |
+| Código del lote y niveles preparados | Niveles previstos: 0,5 y del 1 al 9. |
+| Incidencias y decisión sobre el producto |	No se registraron incidencias |
 | Ruta química de residuos indicada por el centro | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Autoevaluación | Logrado |
 
 ---
