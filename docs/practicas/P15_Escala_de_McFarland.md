@@ -363,7 +363,7 @@ La preparación permitió observar cómo las diferentes proporciones de los reac
 | Cálculos y fecha de preparación | Preparación de ambas disoluciones y distribución de volúmenes según la tabla. Fecha: 02/12/2026. |
 | Código del lote y niveles preparados | Niveles previstos: 0,5 y del 1 al 9. |
 | Incidencias y decisión sobre el producto |	No se registraron incidencias |
-| Ruta química de residuos indicada por el centro | [Escribe aquí] |
+| Ruta química de residuos indicada por el centro | Recogida en el recipiente o circuito de residuos químicos autorizado por el centro. |
 | Autoevaluación | Logrado |
 
 ---
