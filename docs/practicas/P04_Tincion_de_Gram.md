@@ -100,10 +100,10 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 - **Fecha real de realización:** 25/11/2026
 - **Grupo:** 2º LCB
 - **Pareja de trabajo, si procede:** Pareja: Natalia Carrasco Jiménez
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real con colonia autorizada / alternativa docente; describe cuál]
-- **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
-- **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
+- **Rol o tarea principal que realizaste:** Participé en la preparación de la muestra bacteriana, esterilizando el asa de siembra con el mechero Bunsen, recogiendo una pequeña cantidad de colonias de Bacillus de la placa de cultivo y mezclándola con una gota de suero fisiológico sobre el portaobjetos para preparar el frotis. También participé en la tinción de Gram y en la posterior observación microscópica.
+- **Modalidad realmente realizada:** Ejecución práctica de la tinción de Gram y observación microscópica de una muestra bacteriana.
+- **Código de cepa y colonia asignada:** No dispongo del código de identificación de la cepa ni de los datos de procedencia de la colonia.
+- **Kit de Gram utilizado:** Kit de tinción de Gram del laboratorio. No se dispone de los datos del fabricante, lote ni fecha de caducidad.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -113,13 +113,17 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
-| Equipos | [Microscopio y objetivo; mechero Bunsen solo si está autorizado] |
-| Reactivos/materiales | [Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos] |
+| Instrumental | [Portaobjetos, asa de siembra, pipeta Pasteur, papel de filtro, puente de tinción, frasco lavador, cubeta u otro, papel de filtro y aceite de inmersión. |
+| Equipos | Microscopio óptico. Objetivos utilizados: 40x y 100x con aceite de inmersión; mechero Bunsen solo si está autorizado |
+| Reactivos/materiales | Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI (bata y guantes), recipiente de residuos |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Líquidos sobrantes de los reactivos y lavados | Residuos químicos |
+| Material desechable que haya estado en contacto con la muestra bacteriana | Biológicos o infecciosos |
+| Portaobjetos y otros elementos de vidrio contaminados o rotos | Punzocortantes |
+
+
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -129,9 +133,9 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No previstos para la tinción; escribe «No aplica» salvo que las condiciones autorizadas requieran alguno] |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | La observación se realizó mediante un microscopio óptico, utilizando inicialmente el objetivo de 40 aumentos (40×) y posteriormente el de 100 aumentos (100×), empleando aceite de inmersión para facilitar la observación con este último objetivo. |
+| Características del producto o resultado final | La muestra se obtuvo a partir de una colonia de Bacillus de una placa de cultivo. Para preparar el frotis, se esterilizó el asa de siembra utilizando el mechero Bunsen, se recogió una pequeña cantidad de colonia y se mezcló con una gota de suero fisiológico sobre el portaobjetos. Posteriormente, se realizó la tinción de Gram aplicando cristal violeta durante 1 minuto, Lugol durante 1 minuto, decolorante durante 30 segundos o menos y safranina durante 1 minuto. Entre cada reactivo se realizaron lavados con agua destilada. Finalmente, se observó la preparación con los objetivos de 40× y 100×, utilizando aceite de inmersión en este último. Se observaron bacilos de color violeta-azulado, compatibles con una reacción Gram positiva, dispuestos principalmente formando cadenas. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
