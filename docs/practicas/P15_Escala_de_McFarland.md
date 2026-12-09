@@ -29,13 +29,13 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
-| Fecha de realización | [dd/mm/aaaa] |
-| Fecha de preparación | [dd/mm/aaaa] |
-| Rol desempeñado | [Cálculos / preparación de disoluciones / distribución en tubos / registro] |
+| Nombre y apellidos | Cristina Llamazares Santiago |
+| Grupo / pareja de trabajo | Pareja: Natalia Carrasco Jiménez |
+| Fecha de realización | 02/12/2026 |
+| Fecha de preparación | 02/12/2026 |
+| Rol desempeñado | 	Preparación de disoluciones y distribución de volúmenes en los tubos mediante micropipetas. |
 | Modalidad | Preparación real en el laboratorio docente |
-| Código del lote docente | [Escribe aquí, sin datos personales] |
+| Código del lote docente | No facilitado |
 
 ---
 
