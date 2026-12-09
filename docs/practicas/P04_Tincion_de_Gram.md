@@ -199,19 +199,29 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | Se siguió la secuencia de los reactivos y se respetaron los tiempos establecidos. | Se realizaron lavados con agua destilada entre los reactivos y se controló especialmente el tiempo de decoloración para evitar alterar la tinción. | No se apreciaron problemas que impidieran la observación e interpretación de la muestra. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 
-[Escribe aquí tu interpretación técnica.]
+En la observación microscópica se identificaron bacterias con morfología bacilar, es decir, con forma de bastón, y dispuestas principalmente formando cadenas. Presentaban una coloración violeta-azulada, lo que indica una reacción Gram positiva. Este resultado es compatible con el género Bacillus, que se caracteriza por presentar bacterias con forma de bacilo y, habitualmente, reacción Gram positiva.
+
+No se dispone de información suficiente sobre controles positivos y negativos para confirmar completamente la validez de la tinción mediante su comparación. Por tanto, la interpretación se basa en la coloración y la morfología observadas en la preparación.
+
+Una sobredecoloración podría provocar que bacterias Gram positivas perdieran el color violeta y aparecieran rosadas debido a la acción excesiva del decolorante, dando lugar a un falso resultado Gram negativo. Por el contrario, una decoloración insuficiente podría hacer que bacterias Gram negativas conservaran el cristal violeta y aparecieran violetas, produciendo una interpretación incorrecta.
+
+La tinción de Gram no permite identificar de manera definitiva la especie bacteriana, ya que únicamente proporciona información sobre la reacción tintorial, la morfología y la disposición celular. Para identificar la especie serían necesarias otras pruebas complementarias, como pruebas bioquímicas o técnicas de identificación molecular.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
 
-[Escribe aquí tu conclusión.]
+La práctica permitió realizar una tinción de Gram y observar las características morfológicas y tintoriales de una muestra bacteriana procedente de una colonia de Bacillus.
+
+El resultado obtenido fue compatible con bacterias Gram positivas, ya que se observaron estructuras de color violeta-azulado, con morfología de bacilos y disposición principalmente en cadenas. La observación se realizó utilizando los objetivos de 40× y 100×, empleando aceite de inmersión con este último.
+
+Considero que se alcanzó el objetivo principal de la práctica, ya que conseguimos preparar la muestra, aplicar los diferentes reactivos y observar e interpretar la reacción tintorial. Como limitación, no se dispone de información sobre controles positivos y negativos que permitan verificar completamente el resultado, y tampoco es posible identificar la especie bacteriana únicamente mediante esta técnica.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -219,35 +229,35 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué paso de la secuencia de Gram consideras más determinante para no alterar la reacción tintorial y cómo verificaste que se controló adecuadamente?
 
-   [Respuesta del alumnado]
+   Considero que el paso más importante es la decoloración, porque determina si las bacterias conservan o pierden el colorante violeta. Si se realiza durante demasiado tiempo, las bacterias Gram positivas pueden perder su coloración y dar un resultado incorrecto. En nuestra práctica controlamos este paso limitando su duración a 30 segundos o menos, siguiendo las indicaciones establecidas. También realizamos un lavado con agua destilada después de cada reactivo.
 
 **2. Interpretación — Sobre la edad del cultivo:** ¿De qué manera la edad o el estado fisiológico de la colonia empleada puede modificar la respuesta tintorial esperada en bacterias Gram positivas?
 
-   [Respuesta del alumnado]
+   La edad del cultivo puede influir en el resultado de la tinción de Gram. Las bacterias Gram positivas jóvenes suelen conservar mejor el cristal violeta debido a la estructura de su pared celular, rica en peptidoglucano. Sin embargo, cuando el cultivo envejece, la pared celular puede deteriorarse y algunas bacterias pueden perder parte de su capacidad para retener el colorante, mostrando una reacción Gram variable o incluso una coloración rosada. Por ello, es importante tener en cuenta la edad y el estado del cultivo al interpretar los resultados.
 
 **3. Conclusiones — Sobre el alcance diagnóstico:** Más allá de orientar el grupo tintorial y la morfología, ¿qué información crítica sobre la cepa no puede obtenerse mediante esta técnica y qué pruebas posteriores requeriría?
 
-   [Respuesta del alumnado]
+  La tinción de Gram no permite conocer la especie exacta de la bacteria ni determinar todas sus características. Tampoco permite conocer por sí sola su actividad metabólica, sus propiedades bioquímicas o su sensibilidad a los antibióticos. Para obtener esta información sería necesario realizar pruebas complementarias, como pruebas bioquímicas, pruebas de identificación bacteriana y antibiogramas cuando estén indicados. También podrían utilizarse técnicas moleculares para conseguir una identificación más precisa.
 
 **4. Aprendizaje y transferencia — Sobre otras técnicas:** De las habilidades desarrolladas al preparar el frotis y controlar tiempos críticos en Gram, ¿cuáles consideras directamente transferibles a otras tinciones diferenciales (como Ziehl-Neelsen)?
 
-   [Respuesta del alumnado]
+  Las habilidades que considero más importantes y que se pueden aplicar a otras tinciones son la preparación de un frotis fino y homogéneo, la correcta fijación de la muestra, el manejo adecuado de los reactivos y el control de los tiempos de actuación. También es importante realizar los lavados correctamente y observar la preparación utilizando el microscopio óptico. Estas habilidades son útiles en otras técnicas diferenciales, como la tinción de Ziehl-Neelsen, aunque esta utiliza reactivos y condiciones específicas diferentes.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 25/11/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Kit, reactivos y lotes o referencias | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja: Natalia Carrasco Jiménez |
+| Modalidad y origen del material o evidencia | Ejecución real a partir de una colonia de Bacillus procedente de una placa de cultivo del laboratorio. |
+| Kit, reactivos y lotes o referencias | Kit de tinción de Gram del laboratorio: cristal violeta, Lugol, decolorante y safranina. No se dispone de los datos de fabricante, lote ni caducidad. |
+| Controles | No se dispone de información sobre la utilización de controles positivos y negativos. |
+| Resultado | Bacilos de color violeta-azulado, compatibles con Gram positivos, con disposición principalmente en cadenas. Observación con objetivos de 40× y 100× y aceite de inmersión. |
+| Interpretación | Resultado compatible con bacilos Gram positivos, sin identificación definitiva de especie. |
+| Incidencias y acciones correctoras | No se detectaron incidencias importantes. Se controlaron los tiempos de actuación y se realizaron lavados entre reactivos. |
+| Ruta de residuos aplicada | Los restos de colorante se depositaron en la garrafa grande. |
+| Estado de entrega | Entregado |
 
 ---
