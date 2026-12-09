@@ -116,7 +116,9 @@ Antes de comenzar, responde:
 
 > ¿Por qué la turbidez de esta escala no representa una medida de células viables? Explica qué material se mezcla y qué producto observado genera el gradiente.
 
-[Escribe aquí]
+La turbidez de esta escala no representa una medida de células viables porque en esta práctica no se utilizan microorganismos, sino que se mezclan dos disoluciones químicas: cloruro de bario dihidratado y ácido sulfúrico diluido. Al reaccionar ambas sustancias, se produce sulfato de bario, que queda en suspensión y provoca una turbidez blanquecina. 
+
+El gradiente de turbidez se obtiene variando las proporciones de ambas disoluciones en los diez tubos. A medida que aumenta la cantidad de cloruro de bario, aumenta la turbidez de la mezcla. Por tanto, esta escala sirve como referencia visual de turbidez, pero no permite determinar la cantidad de bacterias vivas ni su viabilidad.
 
 ---
 
