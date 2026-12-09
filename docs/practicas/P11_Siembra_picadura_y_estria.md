@@ -90,7 +90,7 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| La sesión se realiza de forma real y supervisada | Sí ] | Práctica realizada en el laboratorio docente bajo supervisión. |
+| La sesión se realiza de forma real y supervisada | Sí  | Práctica realizada en el laboratorio docente bajo supervisión. |
 | Dispongo de los EPI requeridos y del puesto preparado | Sí  | En las imágenes se aprecia |
 | He identificado los tres tubos, sus medios y códigos de trazabilidad | Sí  | Se identificaron los tubos A y C como tubos con agar inclinado y el B como tubo con agar recto.  |
 | He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | Sí | Cultivo previo: Bacillus CECT 40. |
