@@ -113,14 +113,14 @@ Valores límite recomendados (EU, 2008; AEMPS, 2009; OMS, 2011; PIC/S, 2014). Pa
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha de la toma de muestras:** [dd/mm/aaaa]
-- **Fecha de la lectura final:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja o equipo de trabajo, si procede:** [Indica los nombres o escribe «Trabajo individual»]
+- **Nombre y apellidos:** Cristina Llamazares Santiago
+- **Fecha de la toma de muestras:** 16/12/2026
+- **Fecha de la lectura final:** 18/12/2026
+- **Grupo:** 2º LCB
+- **Pareja o equipo de trabajo, si procede:** Trabajo individuaL
 - **Rol o tarea principal que realizaste:** [Describe tu participación]
 - **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio docente; describe cualquier fase que no hayas realizado personalmente]
-- **Superficies muestreadas y momento de la toma:** [Indica cada superficie y si la toma fue antes o después de la limpieza]
+- **Superficies muestreadas y momento de la toma:** La muestra se tomó del manillar de la puerta del baño
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
